@@ -1,0 +1,8 @@
+# Python test dependencies (Playwright + pytest + env helpers)
+playwright>=1.40.0
+pytest>=7.0.0
+pytest-playwright>=0.3.0
+python-dotenv>=0.21.0
+
+# Optional utilities you may find useful
+requests>=2.28.0
